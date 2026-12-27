@@ -42,3 +42,15 @@ section[id]{scroll-margin-top:90px}
 .wizard .brand span,.nav .brand span{font-size:17px}
 .wizard .brand small,.nav .brand small{font-size:10px}
 }
+
+/* Mobile hero: comfortable text size and natural word wrapping. */
+@media (max-width: 560px) {
+  .hero h1 {
+    font-size: clamp(31px, 8.6vw, 43px);
+    line-height: 1.08;
+    hyphens: none;
+    overflow-wrap: normal;
+    word-break: normal;
+    text-wrap: balance;
+  }
+}
